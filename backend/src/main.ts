@@ -15,6 +15,8 @@ async function bootstrap() {
       'http://localhost:5173',
       'https://frontend-patient-paper-5906.fly.dev',
       'https://meucarrodelinhasalinas.com.br',
+      'https://meu-carro-de-linha-copia.onrender.com',
+       process.env.CLIENT_URL || '',
     ],
     methods: 'GET,HEAD,PUT,PATCH,POST,DELETE,OPTIONS',
     credentials: true,
